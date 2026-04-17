@@ -272,7 +272,6 @@ def render_bundle_preview(
     <section class="hero">
       <div class="eyebrow">Repository-native Workflow Clinic</div>
       <h1>Workflow Clinic GitHub Addon Preview</h1>
-      <p>This local page previews the same surfaces users see in GitHub: an Actions summary, a PR comment, repository issue drafts, and Workflow Doctor handoff or PR proposals. The actual production interface is GitHub itself, not a separate standalone app.</p>
     </section>
 
     <section class="cards">
@@ -280,22 +279,6 @@ def render_bundle_preview(
     </section>
 
     <section class="layout">
-      <div class="panel">
-        <h2>GitHub Native UX</h2>
-        <p class="muted">In real usage, maintainers usually do not run a standalone UI. They see Workflow Clinic through their existing repository workflow.</p>
-        <ul class="surface-list">
-          <li><strong>Actions tab:</strong> run logs, uploaded artifacts, and the job summary.</li>
-          <li><strong>Pull request thread:</strong> the PR bot comment with score, findings, and next steps.</li>
-          <li><strong>Issues tab:</strong> issue drafts created or updated for affected workflows.</li>
-          <li><strong>Pull requests:</strong> Workflow Doctor fix PRs for supported workflow types.</li>
-        </ul>
-        <div class="chips">
-          <span class="chip">Repository: {escape(str(repo_label))}</span>
-          <span class="chip">Changed workflows: {escape(str(count_changed_workflows(bundle_dir)))}</span>
-          <span class="chip warn">LLM agent active: {escape(agent_enabled)}</span>
-        </div>
-      </div>
-
       <div class="panel">
         <h2>Artifacts</h2>
         <p class="muted">These are the files produced by <code>github-bundle</code>. They are uploaded by the GitHub Action and can also be inspected locally.</p>
